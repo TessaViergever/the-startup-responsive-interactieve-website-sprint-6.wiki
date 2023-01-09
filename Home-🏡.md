@@ -20,18 +20,24 @@ _Deze opdracht is done ✔ als:_
 
 ...Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
 
-* 
-* 
-* 
+* HTML (semantic, DRY, naming, comments, consistency)
+* CSS (semantic, DRY, naming, comments, consistency, componenten, custom properties, keyframes,)
+* JS?
+* Responsive
+* Accessibility
+* Mobile first (container/media queries)
 
  ...Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 
-* 
+* commits
 * 
  ...Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
 
-* 
-* 
+* user test -> uitleg vragen
+* W3C validator
+* accessibility (lighthouse + handmatige test)
+* code/design reviews & feedback & issues
+* zelf testen in browser (bijv. responsibility op verschillende devices)
 
  ...De website staat op Github en heeft een live url
 
