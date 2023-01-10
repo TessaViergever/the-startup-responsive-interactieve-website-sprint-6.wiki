@@ -55,7 +55,7 @@ _Deze opdracht is done ✔ als:_
 
 _In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voeren._
 
-_Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw opdrachtgever✔, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done._
+_Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw opdrachtgever✔, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done✔._
 
 - op 09/01 gesprek gehad met Jim van Water 4 Later (minor ondernemerschap HvA)
 - vooraf even opnieuw ingelezen over (de)briefing + in mijn notitieboek een lijstje gemaakt van de stappen (guideline bij het gesprek + om mee te schrijven)
