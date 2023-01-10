@@ -67,6 +67,7 @@ _Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw
 
 - thuis website vanmoof bekeken: zijn er elementen die ik kan gebruiken? En wat niet? (laadt bijv erg langzaam)
 - huidige webiste opdrachtgever bekeken (niet mobielvriendelijk)
+- thuis websites van concurrenten bekeken
 
 
 ### Ontwerpen ✏️
