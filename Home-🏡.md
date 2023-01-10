@@ -71,6 +71,10 @@ _Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw
 
 ### Ontwerpen ✏️
 
+_In de ontwerpfase neem je ontwerpbeslissingen en zorg je dat je precies weet wat je moet gaan bouwen._
+
+_Bijvoorbeeld: het maken van idee-schetsen, wireframes en wireflows tekenen, labels bepalen, responsive layout uitwerken, breakpoints bepalen en breakdowns maken voor onderzoek naar semantische HTML elementen die je nodig hebt, hoe je de layout in CSS zou kunnen maken en welke JS en CSS je nodig hebt voor interacties en animaties._
+
 - thuis alvast wat snelle schetsen gemaakt gebaseerd op het voorbeeld van de vanmoof website die opdr gever liet zien
 - op 10/01 door met schetsen op school (lo-fi)
 
