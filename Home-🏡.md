@@ -59,8 +59,8 @@ _Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw
 
 - op 09/01 gesprek gehad met Jim van Water 4 Later (minor ondernemerschap HvA)
 - vooraf even opnieuw ingelezen over (de)briefing + in mijn notitieboek een lijstje gemaakt van de stappen (guideline bij het gesprek + om mee te schrijven)
-- tijdens gesprek duidelijk dat opdrachtgever niet goed weet wat ze willen
-- gevraagd of hij screenshots wil maken van voorbeelden die ze mooi vinden (op dit verzoek liet hij de website van vanmoof zien - compleet het tegenovergestelde van wat ze nu hebben)
+- tijdens gesprek duidelijk dat opdrachtgever niet goed weet wat ze willen, ik heb geprobeerd om mee te denken
+- bijv. gevraagd of hij screenshots wil maken van voorbeelden die ze mooi vinden (op dit verzoek liet hij de website van vanmoof zien - compleet het tegenovergestelde van wat ze nu hebben)
 - aardige opdrachtgever met een mooi idee. Uit het gesprek veel onduidelijkheid van beide kanten. Afgesproken dat Jim mij op 10/01 de content/wensenlijst doorstuurt. Dat ik di/woe overleg met docenten over een aantal dingen (bijv. gebruik van Wix) en dan bekijk wat realistisch/haalbaar is voor mij en dit (hopelijk woensdag) terugkoppel naar ze.
 - alvast ons gesprek digitaal uitgewerkt in Word
 - 
@@ -72,7 +72,7 @@ _Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw
 ### Ontwerpen ✏️
 
 - thuis alvast wat snelle schetsen gemaakt gebaseerd op het voorbeeld van de vanmoof website die opdr gever liet zien
-- op 10/01 door met schetsen op school
+- op 10/01 door met schetsen op school (lo-fi)
 
 ### Bouwen 🔨
 
