@@ -5,18 +5,18 @@ _Deze opdracht is done ✔ als:_
  _...Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki_<br>
 
  _...Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren_<br>
-* briefing✔ / debrefing -> op 11/1
+* briefing✔ / debrefing -> op 11/1 app gestuurd, 12 of 13 officiele debriefing mailen
 * huisstijl checken✔ -> heeft de opdrachtgever niet 
-* content checken✔ -> stuurt de opdrachtgever 10/01 naar me op
+* content checken✔ -> stuurt de opdrachtgever 10/01 naar me op ✔
 * checken: wie is de doelgroep?✔ -> aannemers/bedrijven in de nieuwbouw (B2B)
 * wat is de userstory?✔ Water4Later wil een aantrekkelijke website zodat klanten (aannemersbedrijven) hun regenwateropvangsysteem willen aanschaffen en intergreren in hun nieuwbouwprojecten. Hiermee wil Water4Later de verspilling van drinkwater verminderen.
 * planning maken (Github planningboard of trello) 
 
  _...Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen_
 
-* schetsen lo-fi + high-fi (evt. Figma prototype om te oefenen met Figma)
+* schetsen lo-fi + high-fi✔ (evt. Figma prototype om te oefenen met Figma)
 * schetsen voor mobile en desktop (responsive - breakpointschets)
-* breakdownschets (hints HTML, CSS, JS voor de bouwfase)
+* breakdownschets✔ (hints HTML, CSS, JS voor de bouwfase)
 * wireflow (wireframes) + userflow maken (user friendly)
 
 
@@ -34,6 +34,7 @@ _Deze opdracht is done ✔ als:_
 * commits
 * push/pull
 * issues aanzetten Github ✔
+
  ...Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
 
 * user test - sprint 5 erin verwerken -> uitleg vragen!
@@ -59,38 +60,42 @@ _Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw
 
 - op 09/01 gesprek gehad met Jim van Water 4 Later (minor ondernemerschap HvA)
 - vooraf even opnieuw ingelezen over (de)briefing + in mijn notitieboek een lijstje gemaakt van de stappen (guideline bij het gesprek + om mee te schrijven)
-- tijdens gesprek duidelijk dat opdrachtgever niet goed weet wat ze willen, ik heb geprobeerd om mee te denken
-- bijv. gevraagd of hij screenshots wil maken van voorbeelden die ze mooi vinden (op dit verzoek liet hij de website van vanmoof zien - compleet het tegenovergestelde van wat ze nu hebben)
+- tijdens gesprek duidelijk dat opdrachtgever niet goed weet wat ze willen, ik heb geprobeerd om mee te denken (bijv. one page of verschillende pagina's?)
+- ook gevraagd of hij screenshots wil maken van voorbeelden die ze mooi vinden (op dit verzoek liet hij de website van VanMoof zien - compleet het tegenovergestelde van wat ze nu hebben.
 - aardige opdrachtgever met een mooi idee. Uit het gesprek veel onduidelijkheid van beide kanten. Afgesproken dat Jim mij op 10/01 de content/wensenlijst doorstuurt. Dat ik di/woe overleg met docenten over een aantal dingen (bijv. gebruik van Wix) en dan bekijk wat realistisch/haalbaar is voor mij en dit (hopelijk woensdag) terugkoppel naar ze.
-- alvast ons gesprek digitaal uitgewerkt in Word
-- 
+- alvast ons gesprek gedeeltelijk digitaal uitgewerkt in Word
 
-- thuis website vanmoof bekeken: zijn er elementen die ik kan gebruiken? En wat niet? (laadt bijv erg langzaam)
-- huidige webiste opdrachtgever bekeken (niet mobielvriendelijk)
-- thuis websites van concurrenten bekeken
+- thuis website VanMoof bekeken: zijn er elementen die ik kan gebruiken? (Strak/layout) & wat niet? (laadt bijv erg langzaam)
+- huidige webiste opdrachtgever bekeken: zijn er elementen die ik kan gebruiken? (kleuren?) & Wat niet? (niet responsive)
+- thuis websites van concurrenten die hoog in Google staan bekeken (kwaliteit viel me tegen, valt winst te behalen voor ze denk ik)
+
+11/01 
+- met docent overlegd over Wix en de situatie besproken. Met Wix werken is inderdaad niet de bedoeling en wat ik in de tussentijd heb gedaan is precies wat wel de bedoeling van de opdracht was. Ik ga hier dan ook mee verder. 
+- appje naar opdrachtgever gestuurd om een update te geven over mijn plan van aanpak. 
 
 
 ### Ontwerpen ✏️
 
 _In de ontwerpfase neem je ontwerpbeslissingen en zorg je dat je precies weet wat je moet gaan bouwen._
 
-_Bijvoorbeeld: het maken van idee-schetsen, wireframes en wireflows tekenen, labels bepalen, responsive layout uitwerken, breakpoints bepalen en breakdowns maken voor onderzoek naar semantische HTML elementen die je nodig hebt, hoe je de layout in CSS zou kunnen maken en welke JS en CSS je nodig hebt voor interacties en animaties._
+_Bijvoorbeeld: het maken van idee-schetsen✔, wireframes en wireflows tekenen, labels bepalen, responsive layout uitwerken, breakpoints bepalen en breakdowns maken voor onderzoek naar semantische HTML elementen die je nodig hebt, hoe je de layout in CSS zou kunnen maken en welke JS en CSS je nodig hebt voor interacties en animaties._
 
 - thuis alvast wat snelle schetsen gemaakt gebaseerd op het voorbeeld van de vanmoof website die opdr gever liet zien
-- op 10/01 door met schetsen op school (lo-fi)
+- op 10/01 door met schetsen op school (lo-fi + high-fi)
+- op 11/01 breakdown gedaan op high-fi schets
 
 ### Bouwen 🔨
 
+- 11/01 o.b.v. breakdownschets heb ik mijn HTML opgezet. Ben daarna met CSS gestart met focus op mobile first.
 - 
--
 
 ### Integreren ♾
 
--
+- tijdens het bouwen tussendoor commits doen zodat mijn lokale werk zo veel mogelijk gelijk loopt met de online versie. Op die manier minder kans om mijn werk kwijt te raken. En als het nodig is om naar een versie terug te zetten is niet in een keer veel werk weg als ik in kleinere stappen werk.
 -
 
 ### Testen 🩺
 
--
+- tijdens het bouwen: inspector in mobile view gezet zodat ik visueel heb wat ik aan het doen ben ipv laptop view. 
 -
 
