@@ -5,9 +5,9 @@ _Deze opdracht is done ✔ als:_
  _...Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki_<br>
 
  _...Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren_<br>
-* briefing✔ / debrefing -> op 11/1 app gestuurd, 12 of 13 officiele debriefing mailen
+* briefing✔ / debrefing -> op 11/1 app gestuurd, 12 of 13 debriefing mailen (niet meer gedaan, prio gelegd op bouwen)
 * huisstijl checken✔ -> heeft de opdrachtgever niet 
-* content checken✔ -> stuurt de opdrachtgever 10/01 naar me op ✔
+* content checken✔ -> opdrachtgever 10/01 naar mij gestuurd ✔
 * checken: wie is de doelgroep?✔ -> aannemers/bedrijven in de nieuwbouw (B2B)
 * wat is de userstory?✔ Water4Later wil een aantrekkelijke website zodat klanten (aannemersbedrijven) hun regenwateropvangsysteem willen aanschaffen en intergreren in hun nieuwbouwprojecten. Hiermee wil Water4Later de verspilling van drinkwater verminderen.
 * planning maken (Github planningboard of trello) 
@@ -15,14 +15,14 @@ _Deze opdracht is done ✔ als:_
  _...Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen_
 
 * schetsen lo-fi + high-fi✔ (evt. Figma prototype om te oefenen met Figma)
-* schetsen voor mobile en desktop (responsive - breakpointschets)
-* breakdownschets✔ (hints HTML, CSS, JS voor de bouwfase)
+* schetsen voor mobile en desktop✔ (responsive - breakpointschets) 
+* breakdownschets✔ (hints HTML, CSS, evt. JS)
 * wireflow (wireframes) + userflow maken (user friendly)
 
 
 ...Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
 
-* HTML (semantic, DRY, naming, comments, consistency)
+* HTML✔ (semantic, DRY, naming, comments, consistency)
 * CSS (semantic, DRY, naming, comments, consistency, componenten, custom properties, keyframes,)
 * JS?
 * Responsive: Mobile first (gebruik maken van container/media queries)
@@ -31,19 +31,19 @@ _Deze opdracht is done ✔ als:_
 
  ...Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 
-* commits
-* push/pull
+* commits ✔
+* push/pull ✔
 * issues aanzetten Github ✔
 
  ...Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
 
 * user test - sprint 5 erin verwerken -> uitleg vragen!
-* W3C validator
+* W3C validator ✔ -> tussendoor gebruikt om html te checken
 * accessibility (lighthouse + handmatige test)
-* code/design reviews & feedback & issues doen + verwerken
+* code/design reviews & feedback & issues doen + verwerken (op vr 13/01✔, )
 * zelf (tussendoor) testen in browser (bijv. responsibility op verschillende devices)
 
- ...De website staat op Github en heeft een live url
+ ✔ De website staat op Github en heeft een live url
 
 
 
@@ -83,6 +83,18 @@ _Bijvoorbeeld: het maken van idee-schetsen✔, wireframes en wireflows tekenen, 
 - thuis alvast wat snelle schetsen gemaakt gebaseerd op het voorbeeld van de vanmoof website die opdr gever liet zien
 - op 10/01 door met schetsen op school (lo-fi + high-fi)
 - op 11/01 breakdown gedaan op high-fi schets
+
+- 16/01 animatie opdracht 1: 
+<img width="600" alt="5 snelle schetsen voor animaties in mijn pagina" src="https://user-images.githubusercontent.com/112861180/212857895-27b593f6-d570-40d3-8c1a-363670d4e41d.jpeg">
+<br>
+Ik heb het idee dat ik al te gedetailleerd ben in mijn snelle schetsen. Starten met de opdracht vond ik een beetje lastig want het is vrij breed om interacties te bedenken. Als het button specifiek was bijv, was dit makkelijker geweest denk ik.
+<br>
+<br>
+
+- 16/01 animatie opdracht 2: 
+<img width="600" alt="uitgewerkt versie van 2 van mijn schetsen" src="https://user-images.githubusercontent.com/112861180/212857908-aea5a29e-51e9-4f38-8948-5625676bb24a.jpeg">
+
+
 
 ### Bouwen 🔨
 
