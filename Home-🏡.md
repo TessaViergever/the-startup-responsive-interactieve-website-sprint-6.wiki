@@ -29,10 +29,10 @@ _Deze opdracht is done ✔ als:_
 * Accessibility - sprint 3 erin verwerken
 
 
- ...Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
+ ✔Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 
 * commits ✔
-* push/pull ✔
+* push/pull tussendoor ✔
 * issues aanzetten Github ✔
 
  ...Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
