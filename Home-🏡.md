@@ -87,7 +87,7 @@ _Bijvoorbeeld: het maken van idee-schetsen✔, wireframes en wireflows tekenen, 
 ### Bouwen 🔨
 
 - 11/01 o.b.v. breakdownschets heb ik mijn HTML opgezet. Ben daarna met CSS gestart met focus op mobile first.
-- 
+- 16/01 met Joost check html/css + hoe verder
 
 ### Integreren ♾
 
