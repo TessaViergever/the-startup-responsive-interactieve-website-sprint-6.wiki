@@ -98,15 +98,28 @@ Ik heb het idee dat ik al te gedetailleerd ben in mijn snelle schetsen. Starten 
 
 ### Bouwen 🔨
 
+_In de bouwfase realiseer je de beslissingen uit de ontwerpfase._
+
+_Bijvoorbeeld: toepassen van HTML, CSS en JS, werken volgens conventies en best practices, toegankelijke code schrijven en mobile first toepassen._
+
+
 - 11/01 o.b.v. breakdownschets heb ik mijn HTML opgezet. Ben daarna met CSS gestart met focus op mobile first.
 - 16/01 met Joost check html/css + hoe verder
 
 ### Integreren ♾
 
+_In de integratiefase voer je de aanpassingen door zodat iedereen ze kan zien._
+
+_Bijvoorbeeld: het comitten en pushen van code en publiceren met behulp van Github Pages._
+
 - tijdens het bouwen tussendoor commits doen zodat mijn lokale werk zo veel mogelijk gelijk loopt met de online versie. Op die manier minder kans om mijn werk kwijt te raken. En als het nodig is om naar een versie terug te zetten is niet in een keer veel werk weg als ik in kleinere stappen werk.
 -
 
 ### Testen 🩺
+
+_In de testfase controleer je of jouw aanpassingen werken zoals bedoeld en pas je zo nodig jouw ontwerp of de code aan om te beantwoorden aan jouw bevindingen._
+
+_Bijv: uitvoeren van code/design reviews, user tests met gebruikers, toegankelijkheid testen met lighthouse en handmatige tests, je bevindingen documenteren en bepalen of je nog een iteratie maakt._
 
 - tijdens het bouwen: inspector in mobile view gezet zodat ik visueel heb wat ik aan het doen ben ipv laptop view. 
 -
