@@ -2,31 +2,29 @@
 
 _Deze opdracht is done ✔ als:_
 
- _...Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki_<br>
+ _✔Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki_<br>
 
- _...Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren_<br>
-* briefing✔ / debrefing -> op 11/1 app gestuurd, 12 of 13 debriefing mailen (niet meer gedaan, prio gelegd op bouwen)
-* huisstijl checken✔ -> heeft de opdrachtgever niet 
-* content checken✔ -> opdrachtgever 10/01 naar mij gestuurd ✔
-* checken: wie is de doelgroep?✔ -> aannemers/bedrijven in de nieuwbouw (B2B)
-* wat is de userstory?✔ Water4Later wil een aantrekkelijke website zodat klanten (aannemersbedrijven) hun regenwateropvangsysteem willen aanschaffen en intergreren in hun nieuwbouwprojecten. Hiermee wil Water4Later de verspilling van drinkwater verminderen.
-* planning maken (Github planningboard of trello) 
+ _✔Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren_<br>
+* briefing✔ / debrefing (checken: wie is de doelgroep?✔ huisstijl?✔ content?✔ wat is de userstory?✔ project planning maken✔)
 
- _...Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen_
+
+
+
+ _✔Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen_
 
 * schetsen lo-fi + high-fi✔ (evt. Figma prototype om te oefenen met Figma)
 * schetsen voor mobile en desktop✔ (responsive - breakpointschets) 
 * breakdownschets✔ (hints HTML, CSS, evt. JS)
-* wireflow (wireframes) + userflow maken (user friendly)
+* bij tijd over: wireflow (wireframes) + userflow maken (user friendly)
 
 
-...Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
+✔Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
 
 * HTML✔ (semantic, DRY, naming, comments, consistency)
-* CSS (semantic, DRY, naming, comments, consistency, componenten, custom properties, keyframes,)
-* JS?
-* Responsive: Mobile first (gebruik maken van container/media queries)
-* Accessibility - sprint 3 erin verwerken
+* CSS✔ (semantic, DRY, naming, comments, consistency, componenten, custom properties, keyframes,)
+* JS?✔ (nav open on click)
+* Responsive: Mobile first bouwen✔ (gebruik maken van container/media queries✔)
+* bij tijd over: Accessibility - sprint 3 erin verwerken
 
 
  ✔Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
@@ -40,8 +38,8 @@ _Deze opdracht is done ✔ als:_
 * user test - sprint 5 erin verwerken -> uitleg vragen!
 * W3C validator ✔ -> tussendoor gebruikt om html te checken
 * accessibility (lighthouse + handmatige test)
-* code/design reviews & feedback & issues doen + verwerken (op vr 13/01✔, )
-* zelf (tussendoor) testen in browser (bijv. responsibility op verschillende devices)
+* code/design reviews & feedback & issues doen + verwerken (op vr 13/01✔, op vr 20/1✔)
+* zelf (tussendoor) testen in browser (bijv. responsibility op verschillende devices)✔
 
  ✔ De website staat op Github en heeft een live url
 
@@ -72,6 +70,13 @@ _Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw
 11/01 
 - met docent overlegd over Wix en de situatie besproken. Met Wix werken is inderdaad niet de bedoeling en wat ik in de tussentijd heb gedaan is precies wat wel de bedoeling van de opdracht was. Ik ga hier dan ook mee verder. 
 - appje naar opdrachtgever gestuurd om een update te geven over mijn plan van aanpak. 
+
+* debrefing -> op 11/1 app gestuurd, 12 of 13 debriefing mailen (niet meer gedaan, prio gelegd op bouwen)
+* huisstijl checken -> heeft de opdrachtgever niet 
+* content checken -> opdrachtgever 10/01 naar mij gestuurd (was weinig, word+pdf) 
+* checken: wie is de doelgroep? -> aannemers/bedrijven in de nieuwbouw (B2B)
+* wat is de userstory?✔ Water4Later wil een aantrekkelijke website zodat klanten (aannemersbedrijven) hun regenwateropvangsysteem willen aanschaffen en intergreren in hun nieuwbouwprojecten. Hiermee wil Water4Later de verspilling van drinkwater verminderen.
+* planning maken (Github planningboard of trello) - chaotisch/rommelig voor mijn gevoel. tussendoor steeds meer dingen op de planning (nog niet zo'n goed idee van wat er allemaal moet gebeuren)
 
 
 ### Ontwerpen ✏️
