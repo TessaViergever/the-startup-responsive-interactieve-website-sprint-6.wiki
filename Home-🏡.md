@@ -127,5 +127,5 @@ _In de testfase controleer je of jouw aanpassingen werken zoals bedoeld en pas j
 _Bijv: uitvoeren van code/design reviews, user tests met gebruikers, toegankelijkheid testen met lighthouse en handmatige tests, je bevindingen documenteren en bepalen of je nog een iteratie maakt._
 
 - tijdens het bouwen: inspector in mobile view gezet zodat ik visueel heb wat ik aan het doen ben ipv laptop view. 
--
+- 25-01-23: door mijn issues gegaan, gekeken wat ik kon aanpassen. Wat ik heb gedaan heb ik gesloten.
 
