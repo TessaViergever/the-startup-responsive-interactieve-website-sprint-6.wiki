@@ -1,16 +1,13 @@
 # The Startup - responsive interactieve website 🚀
 
-_Deze opdracht is done ✔ als:_
+_Deze opdracht is done ✅ als:_
 
- _✔Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki_<br>
+ _✅ Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki_<br>
 
- _✔Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren_<br>
+ _✅ Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren_<br>
 * briefing✔ / debrefing (checken: wie is de doelgroep?✔ huisstijl?✔ content?✔ wat is de userstory?✔ project planning maken✔)
 
-
-
-
- _✔Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen_
+ _✅ Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen_
 
 * schetsen lo-fi + high-fi✔ (evt. Figma prototype om te oefenen met Figma)
 * schetsen voor mobile en desktop✔ (responsive - breakpointschets) 
@@ -18,7 +15,7 @@ _Deze opdracht is done ✔ als:_
 * bij tijd over: wireflow (wireframes) + userflow maken (user friendly)
 
 
-✔Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
+_✅ Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren_
 
 * HTML✔ (semantic, DRY, naming, comments, consistency)
 * CSS✔ (semantic, DRY, naming, comments, consistency, componenten, custom properties, keyframes,)
@@ -26,14 +23,13 @@ _Deze opdracht is done ✔ als:_
 * Responsive: Mobile first bouwen✔ (gebruik maken van container/media queries✔)
 * bij tijd over: Accessibility - sprint 3 erin verwerken
 
-
- ✔Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
+ _✅ Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten_
 
 * commits ✔
 * push/pull tussendoor ✔
 * issues aanzetten Github ✔
 
- ...Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
+ _🔛Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren_
 
 * user test - sprint 5 erin verwerken -> uitleg vragen!
 * W3C validator ✔ -> tussendoor gebruikt om html te checken
@@ -41,7 +37,7 @@ _Deze opdracht is done ✔ als:_
 * code/design reviews & feedback & issues doen + verwerken (op vr 13/01✔, op vr 20/1✔)
 * zelf (tussendoor) testen in browser (bijv. responsibility op verschillende devices)✔
 
- ✔ De website staat op Github en heeft een live url
+ ✅ De website staat op Github en heeft een live url
 
 
 
