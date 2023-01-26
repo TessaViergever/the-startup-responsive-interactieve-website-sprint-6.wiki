@@ -82,6 +82,13 @@ _Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw
 * planning maken (Github planningboard of trello) - chaotisch/rommelig voor mijn gevoel. tussendoor steeds meer dingen op de planning (nog niet zo'n goed idee van wat er allemaal moet gebeuren)
 
 
+<img width="500" alt="water 4 later desktop pagina met menu opties en afbeelding met regendruppels" src="https://user-images.githubusercontent.com/112861180/214839768-22015b8a-63ad-4f61-9afe-47687c931416.png">
+<img width="300" alt="water 4 later mobiele pagina" src="https://user-images.githubusercontent.com/112861180/214839734-643ccfd0-f975-4ae8-a4df-8032c084f80a.png">
+<br>
+
+De huidige pagina Water4Later https://www.water4later.com/
+
+
 ## Ontwerpen ✏️
 
 _In de ontwerpfase neem je ontwerpbeslissingen en zorg je dat je precies weet wat je moet gaan bouwen._
