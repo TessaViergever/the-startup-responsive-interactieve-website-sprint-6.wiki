@@ -2,7 +2,7 @@
 
 ## Inhoudsopgave
 
-* [Opdracht criteria ✅](#Deopdrachtisdone✅als)
+* [Opdracht criteria ✅](#Opdrachtcriteria)
 * [Analyseren 🔍](#Analyseren)
 * [Ontwerpen ✏️](#Ontwerpen)
 * [Bouwen 🔨](#Bouwen)
@@ -10,7 +10,7 @@
 * [Testen 🩺](##Testen)
 
 
-## De opdracht is done ✅ als:
+## Opdracht criteria ✅:
 
  _✅ Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki_<br>
 
