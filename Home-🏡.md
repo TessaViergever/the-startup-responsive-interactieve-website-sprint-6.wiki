@@ -136,9 +136,11 @@ _Bijv: uitvoeren van code/design reviews, user tests met gebruikers, toegankelij
 
 - tijdens het bouwen: inspector in mobile view gezet zodat ik visueel heb wat ik aan het doen ben ipv laptop view. 
 - 25-01-23: door mijn issues gegaan, gekeken wat ik kon aanpassen. Wat ik heb gedaan heb ik gesloten.
+- Polypane gebruikt om website op verschillende devices te zien
 
 - color analyser tool gebruikt - socialmedia icons footer lichtere kleur nodig)
 - tabtest door pagina gedaan - lijkt goed te gaan
 - lighthouse test gedaan - 100%?! Handmatige controle - nog niet gedaan
 - issues wegwerken: https://github.com/TessaViergever/the-startup-responsive-interactieve-website-sprint-6/issues
+
 
