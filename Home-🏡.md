@@ -2,12 +2,12 @@
 
 ## Inhoudsopgave
 
-* Opdracht criteria ✅
-* Analyseren 🔍
-* Ontwerpen ✏️
-* Bouwen 🔨
-* Integreren ♾
-* Testen 🩺
+* [Opdracht criteria ✅](#Deopdrachtisdone✅als)
+* [Analyseren 🔍](#Analyseren🔍)
+* [Ontwerpen ✏️](#Ontwerpen✏️)
+* [Bouwen 🔨](#Bouwen🔨)
+* [Integreren ♾](#Integreren♾)
+* [Testen 🩺](#Testen🩺)
 
 
 
