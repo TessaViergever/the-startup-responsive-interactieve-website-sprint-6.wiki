@@ -19,33 +19,33 @@
 
  _✅ Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen_
 
-* schetsen lo-fi + high-fi✔ (evt. Figma prototype om te oefenen met Figma)
-* schetsen voor mobile en desktop✔ (responsive - breakpointschets) 
-* breakdownschets✔ (hints HTML, CSS, evt. JS)
-* bij tijd over: wireflow (wireframes) + userflow maken (user friendly)
+* ✔ schetsen lo-fi + high-fi 
+* ❌ tijd over: Figma prototype (om te oefenen met Figma)
+* ✔ schetsen voor mobile en desktop (responsive - breakpointschets) 
+* ✔ breakdownschets (hints HTML, CSS, evt. JS)
+* ❌ tijd over: wireflow (wireframes) + userflow maken
 
 
 _✅ Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren_
 
-* HTML✔ (semantic, DRY, naming, comments, consistency)
-* CSS✔ (semantic, DRY, naming, comments, consistency, componenten, custom properties, keyframes,)
-* JS?✔ (nav open on click)
-* Responsive: Mobile first bouwen✔ (gebruik maken van container/media queries✔)
-* bij tijd over: Accessibility - sprint 3 erin verwerken
+* ✔ HTML (semantic, DRY, naming, comments, consistency)
+* ✔ CSS (semantic, DRY, naming, comments, consistency, componenten, custom properties, keyframes❌)
+* ✔ JS? (nav open on click)
+* ✔ Responsive: Mobile first bouwen (gebruik maken van container❌/media queries✔)
 
  _✅ Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten_
 
-* commits ✔
-* push/pull tussendoor ✔
-* issues aanzetten Github ✔
+* ✔ commits 
+* ✔ push/pull tussendoor 
+* ✔ issues aanzetten Github 
 
  _🔛Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren_
 
-* user test - sprint 5 erin verwerken -> uitleg vragen!
-* W3C validator ✔ -> tussendoor gebruikt om html te checken
-* accessibility (lighthouse + handmatige test)
-* code/design reviews & feedback & issues doen + verwerken (op vr 13/01✔, op vr 20/1✔)
-* zelf (tussendoor) testen in browser (bijv. responsibility op verschillende devices)✔
+* ❌ user test (sprint 5 erin verwerken) -> uitleg vragen!✔ (meerdere keren gevraagd gedurende de sprint, geen uitleg gekregen)
+* ✔ W3C validator  (tussendoor✔ & aan het einde❌)
+* ✔ accessibility (sprint 3 erin verwerken) (lighthouse✔ + handmatige test❌)
+* ✔ code/design reviews: feedback & issues verwerken (13/01✔ & 20/1✔)
+* ✔ zelf (tussendoor) testen in browser (bijv. responsibility op verschillende devices)
 
  ✅ De website staat op Github en heeft een live url
 
