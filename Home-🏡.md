@@ -50,9 +50,6 @@ _✅ Je toont aan dat je in de bouwfase verschillende methoden en technieken heb
 
  ✅ De website staat op Github en heeft een live url
 
-
-
-
 *** 
 ## Analyseren 🔍
 
@@ -67,7 +64,7 @@ _Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw
 - aardige opdrachtgever met een mooi idee. Uit het gesprek veel onduidelijkheid van beide kanten. Afgesproken dat Jim mij op 10/01 de content/wensenlijst doorstuurt. Dat ik di/woe overleg met docenten over een aantal dingen (bijv. gebruik van Wix) en dan bekijk wat realistisch/haalbaar is voor mij en dit (hopelijk woensdag) terugkoppel naar ze.
 - alvast ons gesprek gedeeltelijk digitaal uitgewerkt in Word
 
-- thuis website VanMoof bekeken: zijn er elementen die ik kan gebruiken? (Strak/layout) & wat niet? (laadt bijv erg langzaam)
+- thuis website VanMoof (https://www.vanmoof.com/nl-NL) bekeken: zijn er elementen die ik kan gebruiken? (Strak/layout) & wat niet? (laadt bijv erg langzaam)
 - huidige webiste opdrachtgever bekeken: zijn er elementen die ik kan gebruiken? (kleuren?) & Wat niet? (niet responsive)
 - thuis websites van concurrenten die hoog in Google staan bekeken (kwaliteit viel me tegen, valt winst te behalen voor ze denk ik)
 
