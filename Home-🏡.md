@@ -15,7 +15,8 @@
  _✅ Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki_<br>
 
  _✅ Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren_<br>
-* briefing✔ / debrefing (checken: wie is de doelgroep?✔ huisstijl?✔ content?✔ wat is de userstory?✔ project planning maken✔)
+* ✔ briefing(checken: wie is de doelgroep? Huisstijl? Content? Wat is de userstory? Project planning maken)
+* ❌ debriefing (afspraken maken over wat je oplevert etc.)
 
  _✅ Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen_
 
@@ -74,7 +75,7 @@ _Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw
 - met docent overlegd over Wix en de situatie besproken. Met Wix werken is inderdaad niet de bedoeling en wat ik in de tussentijd heb gedaan is precies wat wel de bedoeling van de opdracht was. Ik ga hier dan ook mee verder. 
 - appje naar opdrachtgever gestuurd om een update te geven over mijn plan van aanpak. 
 
-* debrefing -> op 11/1 app gestuurd, 12 of 13 debriefing mailen (niet meer gedaan, prio gelegd op bouwen)
+* debrefing -> op 11/1 app gestuurd, intentie 12/13e debriefing mailen: niet meer gedaan, docent gaf aan beter prio op bouwen nu.
 * huisstijl checken -> heeft de opdrachtgever niet 
 * content checken -> opdrachtgever 10/01 naar mij gestuurd (was weinig, word+pdf) 
 * checken: wie is de doelgroep? -> aannemers/bedrijven in de nieuwbouw (B2B)
