@@ -3,12 +3,11 @@
 ## Inhoudsopgave
 
 * [Opdracht criteria ✅](#Deopdrachtisdone✅als)
-* [Analyseren 🔍](#Analyseren🔍)
-* [Ontwerpen ✏️](#Ontwerpen✏️)
-* [Bouwen 🔨](#Bouwen🔨)
-* [Integreren ♾](#Integreren♾)
-* [Testen 🩺](#Testen🩺)
-
+* [Analyseren 🔍](#Analyseren)
+* [Ontwerpen ✏️](#Ontwerpen)
+* [Bouwen 🔨](#Bouwen)
+* [Integreren ♾](#Integreren)
+* [Testen 🩺](##Testen)
 
 
 ## De opdracht is done ✅ als:
