@@ -53,94 +53,76 @@ _✅ Je toont aan dat je in de bouwfase verschillende methoden en technieken heb
 *** 
 ## Analyseren 🔍
 
-_In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voeren._
+Op 09/01 briefing met Jim van Water4Later (minor ondernemerschap HvA). Vooraf even opnieuw ingelezen over (de)briefing + stappenplan in notitieboek als guideline + ontbrekende info noteren. Opdrachtgever weet niet goed wat ze willen en wat er mogelijk is. Geprobeerd om mee te denken (bijv. liever one page of verschillende pagina's? Huidige kleuren aanhouden of aanpasen? Screenshots maken van voorbeelden? -> opdrachtgever liet toen de website van VanMoof zien = compleet het tegenovergestelde van wat ze nu hebben maar gaf wel een goed idee van wat ze mooi vinden). Vriendelijke opdrachtgever met een mooi idee. Afgesproken: opdrachtgever stuurt mij op 10/01 de content/wensenlijst door. Ik overleg di/woe met docenten over onduidelijkheden (bijv. mag ik in Wix werken?). Op basis daarvan kijk ik wat realistisch/haalbaar is voor mij + terugkoppellen naar opdrachtgever.
 
-_Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw opdrachtgever✔, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done✔._
+* huisstijl -> heeft de opdrachtgever niet 
+* content -> is is content maar weinig, op 10/01 door opdrachtgever aangeleverd in Word en PDF. 
+* wie is de doelgroep? -> aannemers/bedrijven in de nieuwbouw (B2B)
+* wat is de userstory? Water4Later wil een aantrekkelijke website zodat klanten (aannemersbedrijven) hun regenwateropvangsysteem willen aanschaffen en intergreren in hun nieuwbouwprojecten. Hiermee wil Water4Later de verspilling van drinkwater verminderen.
+* planning maken (Github planningboard of trello) - vind ik lastig om vooraf te doen (nog niet zo'n goed overzicht van wat er allemaal moet gebeuren en hoe snel)
 
-- op 09/01 gesprek gehad met Jim van Water 4 Later (minor ondernemerschap HvA)
-- vooraf even opnieuw ingelezen over (de)briefing + in mijn notitieboek een lijstje gemaakt van de stappen (guideline bij het gesprek + om mee te schrijven)
-- tijdens gesprek duidelijk dat opdrachtgever niet goed weet wat ze willen, ik heb geprobeerd om mee te denken (bijv. one page of verschillende pagina's?)
-- ook gevraagd of hij screenshots wil maken van voorbeelden die ze mooi vinden (op dit verzoek liet hij de website van VanMoof zien - compleet het tegenovergestelde van wat ze nu hebben.
-- aardige opdrachtgever met een mooi idee. Uit het gesprek veel onduidelijkheid van beide kanten. Afgesproken dat Jim mij op 10/01 de content/wensenlijst doorstuurt. Dat ik di/woe overleg met docenten over een aantal dingen (bijv. gebruik van Wix) en dan bekijk wat realistisch/haalbaar is voor mij en dit (hopelijk woensdag) terugkoppel naar ze.
-- alvast ons gesprek gedeeltelijk digitaal uitgewerkt in Word
-
-- thuis website VanMoof (https://www.vanmoof.com/nl-NL) bekeken: zijn er elementen die ik kan gebruiken? (Strak/layout) & wat niet? (laadt bijv erg langzaam)
-- huidige webiste opdrachtgever bekeken: zijn er elementen die ik kan gebruiken? (kleuren?) & Wat niet? (niet responsive)
-- thuis websites van concurrenten die hoog in Google staan bekeken (kwaliteit viel me tegen, valt winst te behalen voor ze denk ik)
-
-11/01 
-- met docent overlegd over Wix en de situatie besproken. Met Wix werken is inderdaad niet de bedoeling en wat ik in de tussentijd heb gedaan is precies wat wel de bedoeling van de opdracht was. Ik ga hier dan ook mee verder. 
-- appje naar opdrachtgever gestuurd om een update te geven over mijn plan van aanpak. 
-
-* debrefing -> op 11/1 app gestuurd, intentie 12/13e debriefing mailen: niet meer gedaan, docent gaf aan beter prio op bouwen nu.
-* huisstijl checken -> heeft de opdrachtgever niet 
-* content checken -> opdrachtgever 10/01 naar mij gestuurd (was weinig, word+pdf) 
-* checken: wie is de doelgroep? -> aannemers/bedrijven in de nieuwbouw (B2B)
-* wat is de userstory?✔ Water4Later wil een aantrekkelijke website zodat klanten (aannemersbedrijven) hun regenwateropvangsysteem willen aanschaffen en intergreren in hun nieuwbouwprojecten. Hiermee wil Water4Later de verspilling van drinkwater verminderen.
-* planning maken (Github planningboard of trello) - chaotisch/rommelig voor mijn gevoel. tussendoor steeds meer dingen op de planning (nog niet zo'n goed idee van wat er allemaal moet gebeuren)
-
+Thuis de briefing gelijk digitaal uitgewerkt in Word. Website [VanMoof](https://www.vanmoof.com/nl-NL) bekeken: welke elementen kan ik gebruiken? (style/layout) en wat niet? (laadt bijv erg langzaam). [Huidige website opdrachtgever](https://www.water4later.com/) bekeken: welke elementen kan ik gebruiken? (kleuren?) en wat niet? (niet responsive). Top 3 Google websites van concurrenten bekeken (kwaliteit viel me tegen, valt winst te behalen voor ze denk ik!).
 
 <img width="500" alt="water 4 later desktop pagina met menu opties en afbeelding met regendruppels" src="https://user-images.githubusercontent.com/112861180/214839768-22015b8a-63ad-4f61-9afe-47687c931416.png">
 <img width="300" alt="water 4 later mobiele pagina" src="https://user-images.githubusercontent.com/112861180/214839734-643ccfd0-f975-4ae8-a4df-8032c084f80a.png">
 <br>
 
-De huidige pagina Water4Later https://www.water4later.com/
+Op 11/01 met docent overlegd (Wix en overige vragen). Met Wix werken is inderdaad niet de bedoeling en wat ik in de tussentijd heb gedaan is precies wat wel de bedoeling van de opdracht is. Ik ga hier dan ook mee verder. Opdrachtgever geapt met de update over mijn plan van aanpak. Mijn intentie was om de debriefing uit te werken en op te sturen, dit heb ik niet meer gedaan. Docent gaf aan dat bouwen prio is.
 
 
 ## Ontwerpen ✏️
 
-_In de ontwerpfase neem je ontwerpbeslissingen en zorg je dat je precies weet wat je moet gaan bouwen._
+Op de dag van de briefing thuis alvast wat snelle (mobile first) schetsen gemaakt op basis van het voorbeeldwebsite die opdr gever liet zien.
+Op 10/01 op school verder gegaan met schetsen (lo-fi + high-fi). 11/01 breakdown gedaan op mijn high-fi schets.
+<br>
+<img width="300" alt="high-fi mobile first schets+breakdown voor water4later onepage" src="https://user-images.githubusercontent.com/112861180/215266488-95abc5bc-7b8e-45e5-a172-df7d3317dc44.jpeg"> <img width="300" alt="high-fi schets+breakdown desktop voor water4later onepage" src="https://user-images.githubusercontent.com/112861180/215266515-b03a537f-a0c4-456f-aef6-8b7fc7e00046.jpeg">
 
-_Bijvoorbeeld: het maken van idee-schetsen✔, wireframes en wireflows tekenen, labels bepalen, responsive layout uitwerken, breakpoints bepalen en breakdowns maken voor onderzoek naar semantische HTML elementen die je nodig hebt, hoe je de layout in CSS zou kunnen maken en welke JS en CSS je nodig hebt voor interacties en animaties._
 
-- thuis alvast wat snelle schetsen gemaakt gebaseerd op het voorbeeld van de vanmoof website die opdr gever liet zien
-- op 10/01 door met schetsen op school (lo-fi + high-fi)
-- op 11/01 breakdown gedaan op high-fi schets
 
-- 16/01 animatie opdracht 1: 
+Op 16/01 een animatie opdracht gekregen (deel 1): 
+<br>
 <img width="600" alt="5 snelle schetsen voor animaties in mijn pagina" src="https://user-images.githubusercontent.com/112861180/212857895-27b593f6-d570-40d3-8c1a-363670d4e41d.jpeg">
 <br>
 Ik heb het idee dat ik al te gedetailleerd ben in mijn snelle schetsen. Starten met de opdracht vond ik een beetje lastig want het is vrij breed om interacties te bedenken. Als het button specifiek was bijv, was dit makkelijker geweest denk ik.
 <br>
 <br>
-
-- 16/01 animatie opdracht 2: 
+Animatie opdracht (deel 2): 
+<br>
 <img width="600" alt="uitgewerkt versie van 2 van mijn schetsen" src="https://user-images.githubusercontent.com/112861180/212857908-aea5a29e-51e9-4f38-8948-5625676bb24a.jpeg">
-
 
 
 ## Bouwen 🔨
 
-_In de bouwfase realiseer je de beslissingen uit de ontwerpfase._
-
-_Bijvoorbeeld: toepassen van HTML, CSS en JS, werken volgens conventies en best practices, toegankelijke code schrijven en mobile first toepassen._
-
-
-- 11/01 o.b.v. breakdownschets heb ik mijn HTML opgezet. Ben daarna met CSS gestart met focus op mobile first.
-- 16/01 met Joost check html/css + hoe verder
+Op 11/01 heb ik, o.b.v. de breakdownschets, mijn HTML opgezet. Ben daarna met CSS gestart met focus op mobile first.
+Tussendoor heb ik met docenten mijn HTML/CSS gecheckt of het er deze sprint netter uitziet + hoe ik verder kan.
 
 ## Integreren ♾
 
-_In de integratiefase voer je de aanpassingen door zodat iedereen ze kan zien._
-
-_Bijvoorbeeld: het comitten en pushen van code en publiceren met behulp van Github Pages._
-
-- tijdens het bouwen tussendoor commits doen zodat mijn lokale werk zo veel mogelijk gelijk loopt met de online versie. Op die manier minder kans om mijn werk kwijt te raken. En als het nodig is om naar een versie terug te zetten is niet in een keer veel werk weg als ik in kleinere stappen werk.
--
+Tijdens het bouwen heb ik tussendoor commits gedaan, zodat mijn lokale werk zo veel mogelijk gelijk loopt met de online versie. Op die manier is er minder kans om mijn werk kwijt te raken. In kleinere stappen werken geeft het voordeel dat ik een eerdere versie van mijn werk kan terugzetten zonder dan ook gelijk veel werk kwijt te zijn.
 
 ## Testen 🩺
 
-_In de testfase controleer je of jouw aanpassingen werken zoals bedoeld en pas je zo nodig jouw ontwerp of de code aan om te beantwoorden aan jouw bevindingen._
-
-_Bijv: uitvoeren van code/design reviews, user tests met gebruikers, toegankelijkheid testen met lighthouse en handmatige tests, je bevindingen documenteren en bepalen of je nog een iteratie maakt._
-
-- tijdens het bouwen: inspector in mobile view gezet zodat ik visueel heb wat ik aan het doen ben ipv laptop view. 
-- 25-01-23: door mijn issues gegaan, gekeken wat ik kon aanpassen. Wat ik heb gedaan heb ik gesloten.
+Tijdens het bouwen heb ik inspector in mobile view gezet. Dat maakt mobile first werken makkelijker dan vanaf laptop view.
+Op 25-01-23 ben ik door mijn issues gegaan en heb ik gekeken wat ik kon aanpassen. Wat gelukt is, heb ik gesloten.
 - Polypane gebruikt om website op verschillende devices te zien
+<img width="600" alt="water4later website op mobiel scherm en op laptopscherm" src="https://user-images.githubusercontent.com/112861180/215265618-4c85adc8-a5c1-4f53-b6fb-e3b188067370.png">
+
 
 - color analyser tool gebruikt - socialmedia icons footer lichtere kleur nodig)
+<img width="600" alt="color analyser tool resultaten kleuren footer icons niet toegankelijk" src="https://user-images.githubusercontent.com/112861180/215265709-81931e13-4d5e-468b-a068-518f96cde72c.png">
+
 - tabtest door pagina gedaan - lijkt goed te gaan
 - lighthouse test gedaan - 100%?! Handmatige controle - nog niet gedaan
-- issues wegwerken: https://github.com/TessaViergever/the-startup-responsive-interactieve-website-sprint-6/issues
+<img width="600" alt="uitslag lighthouse test 100% toegankelijk desktopversie water4later website" src="https://user-images.githubusercontent.com/112861180/215265796-6f766974-fd21-4db5-840e-be11a3b42b0d.png">
 
+
+- zoveel mogelijk issues weggewerkt + issues ingeschoten waar ik niet aan toe ben gekomen: https://github.com/TessaViergever/the-startup-responsive-interactieve-website-sprint-6/issues
+
+
+***
+
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
 
